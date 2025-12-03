@@ -1,0 +1,7 @@
+{
+  "name": "HAMD AI Assessment",
+  "description": "AI-powered Hamilton Depression Rating Scale assessment with real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
